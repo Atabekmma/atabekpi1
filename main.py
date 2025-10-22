@@ -1,1 +1,5 @@
 print('hello world')
+
+for i in range(10):
+    print(i)
+    input("Pres enter to exit")
